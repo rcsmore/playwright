@@ -1,0 +1,4 @@
+login with valid username and empty password
+login with empty username and valid password
+login with valid username and invalid password
+login with invalid username and valid password

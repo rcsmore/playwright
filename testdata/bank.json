@@ -1,0 +1,8 @@
+{
+    "url": "https://qaplayground.com/bank/login",
+    "username": "standard_user",
+    "password": "bank_sauce",
+    "Invalidusername": "abc",
+    "InvalidPassword": "abc@123"
+}
+

@@ -1,0 +1,9 @@
+{
+"url" : "https://rahulshettyacademy.com/client/#/auth/login",
+"email" : "rohitpune27@gmail.com",
+"password" : "Rohit@123",
+"errorMessage" : "Incorrect email or password.",
+"InvalidPassword" : "abc",
+"productName" :  "ADIDAS ORIGINAL"
+
+}

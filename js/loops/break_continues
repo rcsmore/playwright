@@ -1,0 +1,14 @@
+console.log('******* continue keywords*******');
+for(let p = 1; ; p++)
+{
+if(p>=25)
+    {
+        break   //Break: used inside the loop to terminate the execution flow once condition is matches
+    }
+if(p % 5 ===0) // continue: used inside the loop to skip the current the iteration.
+    {
+        continue
+    }
+
+    console.log(p);
+}
